@@ -1,4 +1,5 @@
 const assert = require('assert');
+const { describe, it } = require('node:test');
 const toPairs = require('to-pairs');
 const fromPairs = require('./');
 
